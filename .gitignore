@@ -1,0 +1,20 @@
+# Office temporary files
+~$*.xlsx
+~$*.xls
+~$*.docx
+~$*.pptx
+
+# Operating system / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python / notebook cache
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+
+# Temporary exports
+*.tmp
+*.bak
